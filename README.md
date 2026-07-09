@@ -1,7 +1,7 @@
-# CodeAlpha DevOps Internship — Task 3: Java Application using Gradle
+# CodeAlpha DevOps Internship â€” Task 3: Java Application using Gradle
 
 ## Overview
-A small Java CLI Unit Converter built and managed with Gradle — demonstrates
+A small Java CLI Unit Converter built and managed with Gradle â€” demonstrates
 dependency management, unit testing, and CI/CD integration. Built as part of
 the CodeAlpha DevOps Internship (Task 3).
 
@@ -16,17 +16,19 @@ the CodeAlpha DevOps Internship (Task 3).
 Java 21, Gradle 9.6.0, JUnit 5 (Jupiter), Apache Commons Lang3, GitHub Actions
 
 ## Project structure
+```
 CodeAlpha_JavaGradleApp/
-+-- app/
-¦   +-- build.gradle
-¦   +-- src/
-¦       +-- main/java/com/codealpha/converter/
-¦       ¦   +-- App.java
-¦       ¦   +-- UnitConverter.java
-¦       +-- test/java/com/codealpha/converter/
-¦           +-- UnitConverterTest.java
-+-- .github/workflows/gradle.yml
-+-- README.md
+  app/
+    build.gradle
+    src/
+      main/java/com/codealpha/converter/
+        App.java
+        UnitConverter.java
+      test/java/com/codealpha/converter/
+        UnitConverterTest.java
+  .github/workflows/gradle.yml
+  README.md
+```
 ## Build, test, run
 
 ```bash
@@ -38,7 +40,7 @@ CodeAlpha_JavaGradleApp/
 
 ## Dependency management
 Uses Apache Commons Lang3 as a real external dependency (`build.gradle`),
-resolved automatically by Gradle from Maven Central — demonstrates dependency
+resolved automatically by Gradle from Maven Central â€” demonstrates dependency
 management beyond just the JDK standard library.
 
 ## CI/CD
@@ -47,12 +49,12 @@ push and pull request via GitHub Actions, using JDK 21 (Temurin).
 
 ## Testing
 JUnit 5 tests cover both conversion functions:
-- `kmToMiles` — verified against a known conversion value
-- `celsiusToFahrenheit` — verified at the freezing point (0°C = 32°F)
+- `kmToMiles` â€” verified against a known conversion value
+- `celsiusToFahrenheit` â€” verified at the freezing point (0Â°C = 32Â°F)
 
 ## Troubleshooting notes
 While scaffolding this project, file contents got crossed between `App.java`,
-`UnitConverter.java`, and the test class during manual editing in VS Code —
+`UnitConverter.java`, and the test class during manual editing in VS Code â€”
 each file briefly held the wrong class. Diagnosed by reading each file's
 actual content directly (`Get-Content`) rather than trusting the editor state,
 and resolved by rewriting each file's content explicitly via PowerShell
@@ -60,6 +62,6 @@ heredocs to guarantee what was on disk matched what was intended.
 
 ## Author
 Muhammad Sufiyan Tariq
-[GitHub](https://github.com/Sufiitrq1) · [LinkedIn](https://linkedin.com/in/sufiyan-tariq-092853253)
+[GitHub](https://github.com/Sufiitrq1) Â· [LinkedIn](https://linkedin.com/in/sufiyan-tariq-092853253)
 
-CodeAlpha DevOps Internship — Task 3
+CodeAlpha DevOps Internship â€” Task 3
