@@ -1,4 +1,4 @@
-# CodeAlpha DevOps Internship — Task 3: Java Application using Gradle
+# CodeAlpha DevOps Internship — Task: Java Application using Gradle
 
 ## Overview
 A small Java CLI Unit Converter built and managed with Gradle — demonstrates
